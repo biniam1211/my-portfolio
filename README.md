@@ -14,4 +14,7 @@ Technologies Used
 HTML5
 CSS3
 JavaScript
-Font Awesome (for icons)
+Fonts: Archivo, Martian Mono, Instrument Serif (Google Fonts), General Sans (Fontshare)
+
+Design
+Editorial "carbon / bone" theme: warm near-black and paper-light modes, orange accent, wide uppercase display type, mono metadata, a scroll-tracking stage rail and a marquee band.
