@@ -1,582 +1,607 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="carbon">
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Biniam Efrem | AI & Cybersecurity Engineer</title>
-  <meta name="description" content="AI & Cybersecurity Engineer at MindHYVE.ai — building intelligent, secure digital solutions.">
+  <title>Biniam Efrem (bini_lele) | Circus kid to AI engineer</title>
+  <meta name="description" content="Biniam Efrem, @bini_lele. Circus kid from Ethiopia, foster care, janitor, now Agentic Full-Cycle Engineer at MindHYVE.ai. I teach AI, build websites that get local businesses found, and I'm building AfterCare for foster youth.">
+  <meta name="author" content="Biniam Efrem">
+  <meta name="theme-color" content="#0D0C0A">
+  <link rel="canonical" href="https://biniam1211.github.io/my-portfolio/">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Biniam Efrem (bini_lele) | Circus kid to AI engineer">
+  <meta property="og:description" content="Circus kid. Foster care. Janitor. AI engineer. Same kid. Different decision.">
+  <meta property="og:url" content="https://biniam1211.github.io/my-portfolio/">
+  <meta property="og:image" content="https://biniam1211.github.io/my-portfolio/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Biniam Efrem (bini_lele)">
+  <meta name="twitter:description" content="Circus kid. Foster care. Janitor. AI engineer.">
+  <meta name="twitter:image" content="https://biniam1211.github.io/my-portfolio/assets/og.png">
+
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="./assets/favicon.png" type="image/png">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="apple-touch-icon" href="./assets/favicon.png">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-  <script src="https://kit.fontawesome.com/b1b8fcb36d.js" crossorigin="anonymous"></script>
-</head>
-<body>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Instrument+Serif:ital@0;1&family=Martian+Mono:wght@300;400;500&family=Noto+Sans+Ethiopic:wght@600&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 
-  <!-- ═══ CURSOR GLOW ═══ -->
-  <div class="cursor-glow" id="cursorGlow"></div>
-
-  <!-- ═══ NAVIGATION ═══ -->
-  <nav id="navbar">
-    <a href="#hero" class="nav__logo">
-      <img src="./assets/favicon.png" alt="BE" id="personal-logo">
-      <span class="nav__logo-text">BE<span class="accent-dot">.</span></span>
-    </a>
-    <ul class="nav__links">
-      <li><a href="#about" class="nav__link">About</a></li>
-      <li><a href="#experience" class="nav__link">Experience</a></li>
-      <li><a href="#projects" class="nav__link">Projects</a></li>
-      <li><a href="#contact" class="nav__link">Contact</a></li>
-    </ul>
-    <div class="nav__actions">
-      <button id="theme-toggle" class="theme-btn" onclick="toggleTheme()" aria-label="Toggle theme">
-        <i class="fa-solid fa-moon"></i>
-      </button>
-      <a href="./assets/Biniam efrem Resume.pdf" target="_blank" class="btn btn--sm btn--accent">Resume</a>
-    </div>
-  </nav>
-
-  <!-- ═══ HERO ═══ -->
-  <section id="hero">
-    <canvas id="particleCanvas"></canvas>
-    <div class="hero__content">
-      <div class="hero__badge reveal">
-        <span class="pulse-dot"></span>
-        Available for opportunities
-      </div>
-      <h1 class="hero__heading reveal">
-        <span class="hero__line">I build</span>
-        <span class="hero__line gradient-text">intelligent & secure</span>
-        <span class="hero__line">digital experiences.</span>
-      </h1>
-      <p class="hero__sub reveal">
-        <span class="accent-text">AI & Cybersecurity Engineer</span> at
-        <a href="https://mindhyve.ai" target="_blank" class="hero__company">MindHYVE.ai</a>
-        — crafting next-generation AGI solutions and fortifying digital infrastructure.
-      </p>
-      <div class="hero__actions reveal">
-        <a href="#projects" class="btn btn--primary">
-          <span>View Projects</span>
-          <i class="fa-solid fa-arrow-right"></i>
-        </a>
-        <a href="#contact" class="btn btn--ghost">
-          <span>Let's Talk</span>
-        </a>
-      </div>
-      <div class="hero__socials reveal">
-        <a href="https://www.linkedin.com/in/biniam-efrem-910aab209/" target="_blank" class="social-icon" aria-label="LinkedIn">
-          <i class="fa-brands fa-linkedin-in"></i>
-        </a>
-        <a href="https://github.com/biniam1211" target="_blank" class="social-icon" aria-label="GitHub">
-          <i class="fa-brands fa-github"></i>
-        </a>
-        <a href="mailto:biniamefrem1211@gmail.com" class="social-icon" aria-label="Email">
-          <i class="fa-solid fa-envelope"></i>
-        </a>
-      </div>
-    </div>
-    <div class="hero__scroll">
-      <div class="scroll-line"></div>
-      <span>Scroll</span>
-    </div>
-  </section>
-
-  <!-- ═══ ABOUT ═══ -->
-  <section id="about">
-    <div class="container">
-      <div class="section-label reveal">
-        <span class="section-number">01.</span>
-        <span>About Me</span>
-        <div class="section-line"></div>
-      </div>
-      <div class="about__grid">
-        <div class="about__text reveal">
-          <h2 class="about__heading">
-            From frontend to the <span class="gradient-text">frontier of AI</span>.
-          </h2>
-          <p class="about__para">
-            I'm an <strong>AI & Cybersecurity Engineer</strong> working at the intersection
-            of artificial intelligence, security, and software engineering. Currently at
-            <strong>MindHYVE.ai</strong> and <strong>DV8 Infosystems</strong> in Newport Beach, CA,
-            where I contribute to building domain-specific AGI agents and secure digital infrastructure.
-          </p>
-          <p class="about__para">
-            My journey started in frontend development and evolved into AI and cybersecurity engineering.
-            I bring a unique perspective — combining user-facing design sensibility with deep technical
-            expertise in AI systems, cloud architecture, and security protocols.
-          </p>
-          <div class="about__languages">
-            <h4>Languages I Speak</h4>
-            <div class="lang-tags">
-              <span class="lang-tag">English</span>
-              <span class="lang-tag">Amharic <small>(Native)</small></span>
-              <span class="lang-tag">Tigrinya <small>(Native)</small></span>
-              <span class="lang-tag">Spanish</span>
-            </div>
-          </div>
-        </div>
-        <div class="about__skills reveal">
-          <h3 class="skills-heading">Tech Arsenal</h3>
-          <div class="skills-grid">
-            <div class="skill-category">
-              <h4 class="skill-category__title"><i class="fa-solid fa-code"></i> Frontend</h4>
-              <div class="skill-pills">
-                <span class="skill-pill">HTML5</span>
-                <span class="skill-pill">CSS3</span>
-                <span class="skill-pill">JavaScript</span>
-                <span class="skill-pill">React</span>
-                <span class="skill-pill">TypeScript</span>
-                <span class="skill-pill">Bootstrap</span>
-              </div>
-            </div>
-            <div class="skill-category">
-              <h4 class="skill-category__title"><i class="fa-solid fa-brain"></i> AI / ML</h4>
-              <div class="skill-pills">
-                <span class="skill-pill">AWS Bedrock</span>
-                <span class="skill-pill">LLMs</span>
-                <span class="skill-pill">Prompt Engineering</span>
-                <span class="skill-pill">AGI Systems</span>
-              </div>
-            </div>
-            <div class="skill-category">
-              <h4 class="skill-category__title"><i class="fa-solid fa-shield-halved"></i> Security</h4>
-              <div class="skill-pills">
-                <span class="skill-pill">Cybersecurity</span>
-                <span class="skill-pill">Threat Detection</span>
-                <span class="skill-pill">Cloud Security</span>
-              </div>
-            </div>
-            <div class="skill-category">
-              <h4 class="skill-category__title"><i class="fa-solid fa-gear"></i> Tools</h4>
-              <div class="skill-pills">
-                <span class="skill-pill">Git</span>
-                <span class="skill-pill">AWS CDK</span>
-                <span class="skill-pill">CLI</span>
-                <span class="skill-pill">npm</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══ EXPERIENCE ═══ -->
-  <section id="experience">
-    <div class="container">
-      <div class="section-label reveal">
-        <span class="section-number">02.</span>
-        <span>Experience & Credentials</span>
-        <div class="section-line"></div>
-      </div>
-      <div class="exp__grid">
-
-        <!-- Timeline -->
-        <div class="timeline reveal">
-          <div class="timeline__item">
-            <div class="timeline__dot"></div>
-            <div class="timeline__card">
-              <div class="timeline__header">
-                <h3>AI & Cybersecurity Engineer</h3>
-                <span class="timeline__company">MindHYVE.ai</span>
-              </div>
-              <span class="timeline__date">2024 — Present</span>
-              <p>Building domain-specific AGI agents and secure AI infrastructure. Working on autonomous cybersecurity threat detection and agentic AI systems powered by HYVE-Fusion cognitive engine.</p>
-            </div>
-          </div>
-          <div class="timeline__item">
-            <div class="timeline__dot"></div>
-            <div class="timeline__card">
-              <div class="timeline__header">
-                <h3>Engineer</h3>
-                <span class="timeline__company">DV8 Infosystems</span>
-              </div>
-              <span class="timeline__date">Irvine, CA</span>
-              <p>Contributing to AI-powered software solutions, cloud services, and cybersecurity infrastructure. Working on industry-specific AI systems for healthcare, legal, and education sectors.</p>
-            </div>
-          </div>
-          <div class="timeline__item">
-            <div class="timeline__dot"></div>
-            <div class="timeline__card">
-              <div class="timeline__header">
-                <h3>Frontend Developer</h3>
-                <span class="timeline__company">Freelance / Projects</span>
-              </div>
-              <span class="timeline__date">2022 — 2024</span>
-              <p>Built responsive web applications and client projects. Developed task management apps, calculators, and professional landing pages using HTML, CSS, JavaScript, and React.</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Certifications -->
-        <div class="certs reveal">
-          <h3 class="certs__title">Certifications</h3>
-          <div class="certs__list">
-            <div class="cert-card">
-              <div class="cert-icon"><i class="fa-brands fa-google"></i></div>
-              <div class="cert-info">
-                <h4>Google AI Essentials</h4>
-                <span>Google / Coursera — 2025</span>
-              </div>
-            </div>
-            <div class="cert-card">
-              <div class="cert-icon"><i class="fa-brands fa-js"></i></div>
-              <div class="cert-info">
-                <h4>JavaScript Certification</h4>
-                <span>W3Schools — 2022</span>
-              </div>
-            </div>
-            <div class="cert-card">
-              <div class="cert-icon"><i class="fa-brands fa-bootstrap"></i></div>
-              <div class="cert-info">
-                <h4>Bootstrap</h4>
-                <span>Codecademy — 2022</span>
-              </div>
-            </div>
-            <div class="cert-card">
-              <div class="cert-icon"><i class="fa-solid fa-terminal"></i></div>
-              <div class="cert-info">
-                <h4>Command Line & Code Foundations</h4>
-                <span>Codecademy — 2022</span>
-              </div>
-            </div>
-            <div class="cert-card">
-              <div class="cert-icon"><i class="fa-brands fa-html5"></i></div>
-              <div class="cert-info">
-                <h4>HTML, CSS & JavaScript</h4>
-                <span>Codecademy — 2022</span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══ PROJECTS ═══ -->
-  <section id="projects">
-    <div class="container">
-      <div class="section-label reveal">
-        <span class="section-number">03.</span>
-        <span>Featured Work</span>
-        <div class="section-line"></div>
-      </div>
-      <div class="projects__grid">
-
-        <article class="project-card project-card--featured reveal">
-          <div class="project-card__image">
-            <img src="./assets/todolist.png" alt="Task Management App">
-            <div class="project-card__overlay">
-              <a href="https://todolistapp-biniam1211.vercel.app/" target="_blank" class="overlay-btn">
-                <i class="fa-solid fa-arrow-up-right-from-square"></i>
-              </a>
-              <a href="https://github.com/biniam1211/Generation_Todo_List_App" target="_blank" class="overlay-btn">
-                <i class="fa-brands fa-github"></i>
-              </a>
-            </div>
-          </div>
-          <div class="project-card__body">
-            <span class="project-label">Web App</span>
-            <h3>Task Management App</h3>
-            <p>Full-featured task management application with CRUD operations, completion tracking, and a clean user interface built with vanilla JavaScript and ES6.</p>
-            <div class="project-tags">
-              <span>HTML</span><span>CSS</span><span>JavaScript</span><span>ES6</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <div class="project-card__image">
-            <img src="./assets/calculator.png" alt="Calculator App">
-            <div class="project-card__overlay">
-              <a href="https://calculator-mu-kohl.vercel.app/" target="_blank" class="overlay-btn">
-                <i class="fa-solid fa-arrow-up-right-from-square"></i>
-              </a>
-              <a href="https://github.com/biniam1211/calculator.git" target="_blank" class="overlay-btn">
-                <i class="fa-brands fa-github"></i>
-              </a>
-            </div>
-          </div>
-          <div class="project-card__body">
-            <span class="project-label">Web App</span>
-            <h3>Calculator</h3>
-            <p>Modern calculator with clean UI supporting arithmetic operations, responsive layout, and keyboard input.</p>
-            <div class="project-tags">
-              <span>HTML</span><span>CSS</span><span>JavaScript</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <div class="project-card__image">
-            <div class="project-placeholder">
-              <i class="fa-solid fa-cloud"></i>
-            </div>
-            <div class="project-card__overlay">
-              <a href="https://github.com/biniam1211/cdk-bedrock-app" target="_blank" class="overlay-btn">
-                <i class="fa-brands fa-github"></i>
-              </a>
-            </div>
-          </div>
-          <div class="project-card__body">
-            <span class="project-label">AI / Cloud</span>
-            <h3>AWS Bedrock CDK App</h3>
-            <p>Infrastructure-as-code project leveraging AWS CDK and Amazon Bedrock for deploying AI/ML models in the cloud.</p>
-            <div class="project-tags">
-              <span>TypeScript</span><span>AWS CDK</span><span>Bedrock</span><span>AI</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <div class="project-card__image">
-            <div class="project-placeholder project-placeholder--alt">
-              <i class="fa-solid fa-globe"></i>
-            </div>
-            <div class="project-card__overlay">
-              <a href="https://github.com/biniam1211/oc-landing-page" target="_blank" class="overlay-btn">
-                <i class="fa-brands fa-github"></i>
-              </a>
-            </div>
-          </div>
-          <div class="project-card__body">
-            <span class="project-label">Client Work</span>
-            <h3>OC Landing Page</h3>
-            <p>Professional web design landing page for an Orange County client. Clean, conversion-focused design with modern aesthetics.</p>
-            <div class="project-tags">
-              <span>HTML</span><span>CSS</span><span>JavaScript</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <div class="project-card__image">
-            <div class="project-placeholder project-placeholder--warm">
-              <i class="fa-solid fa-book-open"></i>
-            </div>
-            <div class="project-card__overlay">
-              <a href="https://github.com/biniam1211/The-Angle-BOOK-Club-" target="_blank" class="overlay-btn">
-                <i class="fa-brands fa-github"></i>
-              </a>
-            </div>
-          </div>
-          <div class="project-card__body">
-            <span class="project-label">Full Stack</span>
-            <h3>The Angle Book Club</h3>
-            <p>A TypeScript-based book club platform for community reading and discussion.</p>
-            <div class="project-tags">
-              <span>TypeScript</span><span>React</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <div class="project-card__image">
-            <div class="project-placeholder project-placeholder--purple">
-              <i class="fa-solid fa-briefcase"></i>
-            </div>
-            <div class="project-card__overlay">
-              <a href="https://github.com/biniam1211/my-portfolio" target="_blank" class="overlay-btn">
-                <i class="fa-brands fa-github"></i>
-              </a>
-            </div>
-          </div>
-          <div class="project-card__body">
-            <span class="project-label">Portfolio</span>
-            <h3>This Portfolio</h3>
-            <p>Personal portfolio featuring particle effects, dark mode, scroll animations, and responsive design.</p>
-            <div class="project-tags">
-              <span>HTML</span><span>CSS</span><span>JavaScript</span>
-            </div>
-          </div>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══ CONTACT ═══ -->
-  <section id="contact">
-    <div class="container">
-      <div class="section-label reveal">
-        <span class="section-number">04.</span>
-        <span>Get In Touch</span>
-        <div class="section-line"></div>
-      </div>
-      <div class="contact__content reveal">
-        <h2 class="contact__heading">
-          Let's build something <span class="gradient-text">extraordinary</span>.
-        </h2>
-        <p class="contact__sub">
-          Whether you have a project, a question, or just want to connect — my inbox is always open.
-        </p>
-        <div class="contact__methods">
-          <a href="mailto:biniamefrem1211@gmail.com" class="contact-card">
-            <i class="fa-solid fa-envelope"></i>
-            <span>biniamefrem1211@gmail.com</span>
-          </a>
-          <a href="https://www.linkedin.com/in/biniam-efrem-910aab209/" target="_blank" class="contact-card">
-            <i class="fa-brands fa-linkedin-in"></i>
-            <span>LinkedIn</span>
-          </a>
-          <a href="https://github.com/biniam1211" target="_blank" class="contact-card">
-            <i class="fa-brands fa-github"></i>
-            <span>GitHub</span>
-          </a>
-        </div>
-        <div class="contact__form-wrapper">
-          <form action="mailto:biniamefrem1211@gmail.com" method="POST" enctype="text/plain" class="contact-form">
-            <div class="form-row">
-              <div class="form-field">
-                <input type="text" name="name" id="name" placeholder=" " required>
-                <label for="name">Name</label>
-              </div>
-              <div class="form-field">
-                <input type="email" name="email" id="email" placeholder=" " required>
-                <label for="email">Email</label>
-              </div>
-            </div>
-            <div class="form-field">
-              <textarea name="message" id="message" rows="5" placeholder=" " required></textarea>
-              <label for="message">Message</label>
-            </div>
-            <button type="submit" class="btn btn--primary btn--full">
-              <span>Send Message</span>
-              <i class="fa-solid fa-paper-plane"></i>
-            </button>
-          </form>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══ FOOTER ═══ -->
-  <footer>
-    <div class="container">
-      <div class="footer__content">
-        <div class="footer__top">
-          <div class="footer__brand">
-            <span class="footer__name">Biniam Efrem<span class="accent-dot">.</span></span>
-            <p>AI & Cybersecurity Engineer</p>
-          </div>
-          <div class="footer__links">
-            <a href="https://github.com/biniam1211" target="_blank">GitHub</a>
-            <a href="https://www.linkedin.com/in/biniam-efrem-910aab209/" target="_blank">LinkedIn</a>
-            <a href="mailto:biniamefrem1211@gmail.com">Email</a>
-            <a href="./assets/Biniam efrem Resume.pdf" target="_blank">Resume</a>
-          </div>
-        </div>
-        <div class="footer__bottom">
-          <p>&copy; 2026 Biniam Efrem. Engineered with purpose.</p>
-        </div>
-      </div>
-    </div>
-  </footer>
-
-  <!-- ═══ FAB ═══ -->
-  <a href="mailto:biniamefrem1211@gmail.com" class="fab" aria-label="Email me">
-    <i class="fa-solid fa-envelope"></i>
-  </a>
-
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Biniam Efrem",
+    "alternateName": "bini_lele",
+    "url": "https://biniam1211.github.io/my-portfolio/",
+    "jobTitle": "Agentic Full-Cycle Engineer",
+    "worksFor": { "@type": "Organization", "name": "MindHYVE.ai", "url": "https://mindhyve.ai" },
+    "homeLocation": { "@type": "Place", "name": "Los Angeles, California" },
+    "knowsLanguage": ["Amharic", "Tigrinya", "English", "Spanish"],
+    "knowsAbout": ["Artificial intelligence", "AI agents", "Cybersecurity", "Web development", "React Native", "Local SEO"],
+    "sameAs": [
+      "https://www.linkedin.com/in/biniam-efrem-910aab209",
+      "https://github.com/biniam1211",
+      "https://www.tiktok.com/@bini_lele",
+      "https://www.instagram.com/bini_lele",
+      "https://www.youtube.com/@BiniamAI",
+      "https://stan.store/Bini_lele"
+    ]
+  }
+  </script>
   <script>
-    /* === Theme Toggle === */
-    function toggleTheme() {
-      document.body.classList.toggle('light');
-      const icon = document.querySelector('#theme-toggle i');
-      const isLight = document.body.classList.contains('light');
-      icon.className = isLight ? 'fa-solid fa-moon' : 'fa-solid fa-sun';
-      localStorage.setItem('theme', isLight ? 'light' : 'dark');
-    }
-    (function() {
-      if (localStorage.getItem('theme') === 'light') {
-        document.body.classList.add('light');
-        const i = document.querySelector('#theme-toggle i');
-        if (i) i.className = 'fa-solid fa-moon';
-      } else {
-        const i = document.querySelector('#theme-toggle i');
-        if (i) i.className = 'fa-solid fa-sun';
-      }
-    })();
-
-    /* === Typewriter in hero (rotating words) === */
-    /* Not needed anymore — replaced with static headline */
-
-    /* === Scroll Reveal === */
-    const ro = new IntersectionObserver((entries) => {
-      entries.forEach(e => {
-        if (e.isIntersecting) { e.target.classList.add('revealed'); ro.unobserve(e.target); }
-      });
-    }, { threshold: 0.12 });
-    document.querySelectorAll('.reveal').forEach(el => ro.observe(el));
-
-    /* === Navbar === */
-    const nav = document.getElementById('navbar');
-    window.addEventListener('scroll', () => nav.classList.toggle('scrolled', scrollY > 60));
-
-    /* === Active nav link === */
-    const sections = document.querySelectorAll('section[id]');
-    window.addEventListener('scroll', () => {
-      const y = scrollY + 100;
-      sections.forEach(s => {
-        const top = s.offsetTop, h = s.offsetHeight, id = s.id;
-        const link = document.querySelector(`.nav__link[href="#${id}"]`);
-        if (link) link.classList.toggle('active', y >= top && y < top + h);
-      });
-    });
-
-    /* === Cursor Glow === */
-    const glow = document.getElementById('cursorGlow');
-    if (window.matchMedia('(pointer:fine)').matches) {
-      document.addEventListener('mousemove', e => {
-        glow.style.opacity = '1';
-        glow.style.left = e.clientX + 'px';
-        glow.style.top = e.clientY + 'px';
-      });
-    }
-
-    /* === Particles === */
-    (function() {
-      const c = document.getElementById('particleCanvas');
-      const ctx = c.getContext('2d');
-      let w, h, pts = [];
-      function resize() { w = c.width = c.parentElement.offsetWidth; h = c.height = c.parentElement.offsetHeight; }
-      resize(); window.addEventListener('resize', resize);
-      class P {
-        constructor() { this.init(); }
-        init() {
-          this.x = Math.random() * w; this.y = Math.random() * h;
-          this.vx = (Math.random() - .5) * .4; this.vy = (Math.random() - .5) * .4;
-          this.r = Math.random() * 1.5 + .5;
-        }
-        update() {
-          this.x += this.vx; this.y += this.vy;
-          if (this.x < 0 || this.x > w) this.vx *= -1;
-          if (this.y < 0 || this.y > h) this.vy *= -1;
-        }
-        draw() {
-          ctx.beginPath(); ctx.arc(this.x, this.y, this.r, 0, Math.PI * 2);
-          ctx.fillStyle = 'rgba(99,102,241,.35)'; ctx.fill();
-        }
-      }
-      for (let i = 0; i < 70; i++) pts.push(new P());
-      (function loop() {
-        ctx.clearRect(0, 0, w, h);
-        for (const p of pts) { p.update(); p.draw(); }
-        for (let i = 0; i < pts.length; i++)
-          for (let j = i + 1; j < pts.length; j++) {
-            const dx = pts[i].x - pts[j].x, dy = pts[i].y - pts[j].y;
-            const d = Math.sqrt(dx * dx + dy * dy);
-            if (d < 130) {
-              ctx.beginPath(); ctx.moveTo(pts[i].x, pts[i].y); ctx.lineTo(pts[j].x, pts[j].y);
-              ctx.strokeStyle = `rgba(99,102,241,${.12 * (1 - d / 130)})`; ctx.lineWidth = .6; ctx.stroke();
-            }
-          }
-        requestAnimationFrame(loop);
-      })();
+    (function () {
+      var t = localStorage.getItem('theme');
+      if (t === 'bone' || t === 'carbon') document.documentElement.setAttribute('data-theme', t);
     })();
   </script>
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+
+  <!-- ═══ TOP BAR ═══ -->
+  <header class="topbar">
+    <a href="#intake" class="topbar__name">Biniam Efrem</a>
+    <nav class="topbar__nav" aria-label="Primary">
+      <button class="chip chip--solid" id="skimBtn" type="button">Skim · 10s</button>
+      <button class="chip" id="cmdBtn" type="button" aria-label="Open command menu"><kbd>⌘K</kbd> Menu</button>
+      <button class="chip" id="themeToggle" type="button" aria-label="Toggle light and dark theme">
+        <span aria-hidden="true">✳</span> <span id="themeLabel">Light</span>
+      </button>
+      <a href="#contact" class="topbar__contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ═══ STAGE RAIL ═══ -->
+  <aside class="rail" aria-hidden="true">
+    <div class="rail__label"><span id="railStage">01 Intake</span><span class="rail__time" id="railTime">in view 00:00.0</span></div>
+    <div class="rail__track">
+      <span class="rail__progress" id="railProgress"></span>
+      <a href="#intake" class="rail__tick" tabindex="-1"></a>
+      <a href="#route" class="rail__tick" tabindex="-1"></a>
+      <a href="#now" class="rail__tick" tabindex="-1"></a>
+      <a href="#aftercare" class="rail__tick" tabindex="-1"></a>
+      <a href="#work" class="rail__tick" tabindex="-1"></a>
+      <a href="#offers" class="rail__tick" tabindex="-1"></a>
+      <a href="#beliefs" class="rail__tick" tabindex="-1"></a>
+      <a href="#contact" class="rail__tick" tabindex="-1"></a>
+    </div>
+  </aside>
+
+  <main id="main">
+
+    <!-- ═══ 01 INTAKE ═══ -->
+    <section id="intake" class="hero stage" data-stage="01 Intake">
+      <div class="trace mono">
+        <p><span class="ethi" lang="am">ሰላም</span> · TRACE <span id="traceId">BE-00000000</span> · stage 01 · intake. Yo, what's good.</p>
+        <p>viewport <span id="vp">—</span> · tz <span id="tz">—</span> · <span id="today">—</span> · pointer: <span id="ptr">—</span></p>
+      </div>
+
+      <div class="hero__grid">
+        <div class="hero__main">
+          <p class="hero__handle mono"><a href="https://www.instagram.com/bini_lele" target="_blank" rel="noopener">@bini_lele</a> · Los Angeles</p>
+          <h1 class="hero__name display">Biniam<br>Efrem</h1>
+          <p class="hero__tagline display">
+            Circus kid. Foster&nbsp;care.<br>
+            Janitor. <span class="accent">AI engineer.</span>
+          </p>
+
+          <p class="hero__route">
+            <span class="mono dim">route →</span>
+            <span class="hero__role display" id="role">Agentic Full-Cycle Engineer</span><span class="caret" aria-hidden="true"></span>
+          </p>
+
+          <p class="hero__intro">
+            Agentic Full-Cycle Engineer at <a href="https://mindhyve.ai" target="_blank" rel="noopener" class="link">MindHYVE.ai</a>.
+            I learned to code on night shifts with no degree and no connections. Now I build AI,
+            <a href="#offers" class="link">teach it to people starting from zero</a>, build websites that get local
+            businesses found, and I'm building <a href="#aftercare" class="link">AfterCare</a> for foster youth.
+          </p>
+
+          <ul class="stats">
+            <li><span class="mono">03</span><span>continents<br>lived on</span><a href="#route" class="mono accent">cf. stage 02</a></li>
+            <li><span class="mono">04</span><span>languages<br>spoken</span><a href="#route" class="mono accent">cf. stage 02</a></li>
+            <li><span class="mono">12+</span><span>projects<br>built</span><a href="#work" class="mono accent">cf. stage 05</a></li>
+          </ul>
+        </div>
+
+        <figure class="hero__subject">
+          <div class="subject">
+            <svg class="subject__route" viewBox="0 0 300 300" aria-hidden="true">
+              <path id="routePath" d="M40 230 C 70 120, 120 260, 150 160 S 230 60, 260 70" fill="none" />
+              <circle cx="40" cy="230" r="4" /><circle cx="95" cy="190" r="4" /><circle cx="150" cy="160" r="4" /><circle cx="205" cy="98" r="4" /><circle cx="260" cy="70" r="6" class="end" />
+            </svg>
+            <ul class="subject__stops mono" aria-hidden="true">
+              <li style="--x:4%;--y:82%">Addis</li>
+              <li style="--x:22%;--y:52%">Brazil</li>
+              <li style="--x:53%;--y:56%">Foster</li>
+              <li style="--x:72%;--y:30%">Night shift</li>
+              <li style="--x:80%;--y:4%" class="accent">AGI</li>
+            </ul>
+            <span class="subject__corner subject__corner--tl"></span>
+            <span class="subject__corner subject__corner--br"></span>
+          </div>
+          <figcaption class="mono dim">subject: one route · Addis Ababa → Los Angeles.</figcaption>
+        </figure>
+      </div>
+
+      <div class="hero__cta">
+        <a href="#offers" class="box-btn box-btn--accent mono">GET /work-with-me</a>
+        <a href="#route" class="box-btn mono">▸ the real story</a>
+      </div>
+    </section>
+
+    <!-- ═══ MARQUEE ═══ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__row">
+        <div class="marquee__inner">
+          <span>Circus</span><i>→</i><span>Foster care</span><i>→</i><span>Janitor</span><i>→</i><span>Night shifts</span><i>→</i><span>AI engineer</span><i>→</i>
+          <span>Circus</span><i>→</i><span>Foster care</span><i>→</i><span>Janitor</span><i>→</i><span>Night shifts</span><i>→</i><span>AI engineer</span><i>→</i>
+        </div>
+      </div>
+      <div class="marquee__row marquee__row--reverse">
+        <div class="marquee__inner outline">
+          <span>Same kid</span><i>→</i><span>Different decision</span><i>→</i><span>Same kid</span><i>→</i><span>Different decision</span><i>→</i>
+          <span>Same kid</span><i>→</i><span>Different decision</span><i>→</i><span>Same kid</span><i>→</i><span>Different decision</span><i>→</i>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══ 02 ROUTE ═══ -->
+    <section id="route" class="stage section" data-stage="02 Route">
+      <header class="section__head">
+        <p class="label">02 / Route</p>
+        <div class="section__title-row">
+          <h2 class="display h2">Where you start isn't the ending.</h2>
+          <span class="mono dim">8 stops · 3 continents</span>
+        </div>
+      </header>
+
+      <ol class="route">
+        <li class="route__stop">
+          <span class="route__n mono">01</span>
+          <div>
+            <p class="route__where mono dim">Ethiopia</p>
+            <h3 class="display h3">The circus</h3>
+            <p>Acrobatics, dancing, performance after school every day, while working at a furniture shop for money. My mom was against it. I kept going.</p>
+          </div>
+        </li>
+        <li class="route__stop">
+          <span class="route__n mono">02</span>
+          <div>
+            <p class="route__where mono dim">Brazil · age 12</p>
+            <h3 class="display h3">Thousands of people a night</h3>
+            <p>A six-month professional show. Lights, crowds, a paycheck bigger than most adults back home. I thought I had it figured out.</p>
+          </div>
+        </li>
+        <li class="route__stop">
+          <span class="route__n mono">03</span>
+          <div>
+            <p class="route__where mono dim">United States</p>
+            <h3 class="display h3">Foster care</h3>
+            <p>No family here. New country, no English. My foster family spoke Spanish, so I learned that first. I finished high school in the system and aged out at 18.</p>
+          </div>
+        </li>
+        <li class="route__stop">
+          <span class="route__n mono">04</span>
+          <div>
+            <p class="route__where mono dim">First job</p>
+            <h3 class="display h3">Janitor. $10 an hour.</h3>
+            <p>From performing for thousands to cleaning toilets on night shifts where nobody knew my name. It got dark. Then I googled "highest paying jobs".</p>
+          </div>
+        </li>
+        <li class="route__stop">
+          <span class="route__n mono">05</span>
+          <div>
+            <p class="route__where mono dim">Self-taught</p>
+            <h3 class="display h3">Rejected. Rejected. Rejected.</h3>
+            <p>YouTube, freeCodeCamp, Codecademy, then the Generation USA full-stack bootcamp. Built projects, applied everywhere. Nobody hired me. I didn't stop.</p>
+          </div>
+        </li>
+        <li class="route__stop">
+          <span class="route__n mono">06</span>
+          <div>
+            <p class="route__where mono dim">Fullerton College · night shifts</p>
+            <h3 class="display h3">Code at the security desk</h3>
+            <p>Computer Science by day. Security guard by night, laptop open in an empty lobby, coding until sunrise. That's how I got my first internship.</p>
+          </div>
+        </li>
+        <li class="route__stop">
+          <span class="route__n mono">07</span>
+          <div>
+            <p class="route__where mono dim">Irvine</p>
+            <h3 class="display h3">"Learn AI. Everything."</h3>
+            <p>Working the front desk of a high-rise, a CEO saw me coding and asked my story. His advice: learn AI, all of it, and adapt fast. That was before AI blew up. I said yes.</p>
+          </div>
+        </li>
+        <li class="route__stop route__stop--now">
+          <span class="route__n mono accent">08</span>
+          <div>
+            <p class="route__where mono accent">Now</p>
+            <h3 class="display h3">Building AGI</h3>
+            <p>Agentic Full-Cycle Engineer at MindHYVE.ai, building production AI systems. Same kid. Different decision.</p>
+          </div>
+        </li>
+      </ol>
+      <p class="route__sign serif">"Same kid. Different decision."</p>
+    </section>
+
+    <!-- ═══ 03 NOW ═══ -->
+    <section id="now" class="stage section" data-stage="03 Now">
+      <header class="section__head">
+        <p class="label">03 / Now</p>
+        <div class="section__title-row">
+          <h2 class="display h2">Four lanes. One owner.</h2>
+          <span class="mono dim">engineer · teacher · builder · founder</span>
+        </div>
+      </header>
+
+      <ol class="rows">
+        <li class="row">
+          <span class="row__idx mono">01</span>
+          <span class="row__when mono">now</span>
+          <div class="row__main">
+            <h3 class="display h3">Agentic Full-Cycle Engineer</h3>
+            <p class="row__org mono accent">MindHYVE.ai · Newport Beach, CA</p>
+            <p>Domain-specific AGI agents and the secure infrastructure they run on, owned from idea to production. Agentic systems and autonomous threat detection on the HYVE-Fusion cognitive engine.</p>
+          </div>
+        </li>
+        <li class="row">
+          <span class="row__idx mono">02</span>
+          <span class="row__when mono">now</span>
+          <div class="row__main">
+            <h3 class="display h3">Creator &amp; AI teacher</h3>
+            <p class="row__org mono accent"><a href="https://www.tiktok.com/@bini_lele" target="_blank" rel="noopener">@bini_lele</a> · TikTok · Instagram · YouTube</p>
+            <p>Free, honest AI and tech steps for people starting from zero: immigrants, first-gen, foster youth, anyone stuck in a dead-end job. In English, Amharic and Tigrinya.</p>
+          </div>
+        </li>
+        <li class="row">
+          <span class="row__idx mono">03</span>
+          <span class="row__when mono">now</span>
+          <div class="row__main">
+            <h3 class="display h3">Websites for local business</h3>
+            <p class="row__org mono accent">Orange County · LA</p>
+            <p>Fast mobile sites that show up on Google and in AI search, with one clear button to call or book. For owners who want customers, not a tech headache.</p>
+          </div>
+        </li>
+        <li class="row">
+          <span class="row__idx mono">04</span>
+          <span class="row__when mono">building</span>
+          <div class="row__main">
+            <h3 class="display h3">Founder, AfterCare</h3>
+            <p class="row__org mono accent">For foster youth</p>
+            <p>Every child-welfare resource in one place, found by zip code. Built by someone who aged out of the system. <a href="#aftercare" class="link">More below.</a></p>
+          </div>
+        </li>
+        <li class="row row--past">
+          <span class="row__idx mono">05</span>
+          <span class="row__when mono">before</span>
+          <div class="row__main">
+            <h3 class="display h3">Engineer · DV8 Infosystems</h3>
+            <p class="row__org mono dim">Irvine, CA</p>
+            <p>AI-powered software, cloud services and security infrastructure for healthcare, legal and education.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ═══ 04 AFTERCARE ═══ -->
+    <section id="aftercare" class="stage section mission" data-stage="04 AfterCare">
+      <header class="section__head">
+        <p class="label">04 / Mission</p>
+        <div class="section__title-row">
+          <h2 class="display h2">AfterCare.</h2>
+          <span class="mono dim">never for sale</span>
+        </div>
+      </header>
+
+      <div class="mission__grid">
+        <div class="mission__lead">
+          <p class="display mission__big">Young people age out with <span class="accent">nobody to ask.</span></p>
+          <p class="serif">I was one of them.</p>
+        </div>
+        <div class="mission__body">
+          <p>
+            Foster youth and the social workers who support them have to dig through dozens of separate
+            sites to find help. AfterCare puts child-welfare and foster care resources in one place,
+            so you can find them, read them and act on them in one click.
+          </p>
+          <ul class="mission__list mono">
+            <li><span class="accent">→</span> resources in one place, not twenty tabs</li>
+            <li><span class="accent">→</span> lookup by zip code, because help changes city to city</li>
+            <li><span class="accent">→</span> built by someone who aged out of the system</li>
+            <li><span class="accent">→</span> safety first: no foster home addresses, ever</li>
+          </ul>
+          <p class="mission__ask">
+            <strong>Looking for pilot partners:</strong> child-welfare agencies, schools, nonprofits and funders.
+          </p>
+          <div class="mission__cta">
+            <a href="mailto:biniamefrem1211@gmail.com?subject=AfterCare%20partnership" class="box-btn box-btn--accent mono">POST /partner</a>
+            <a href="https://github.com/biniam1211/After_care" target="_blank" rel="noopener" class="box-btn mono">source ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ 05 WORK ═══ -->
+    <section id="work" class="stage section" data-stage="05 Work">
+      <header class="section__head">
+        <p class="label">05 / Systems shipped</p>
+        <div class="section__title-row">
+          <h2 class="display h2">Built. Deployed. Live.</h2>
+          <span class="mono dim">12+ entries</span>
+        </div>
+      </header>
+
+      <div class="work">
+        <article class="work__item work__item--wide">
+          <div class="work__media work__media--type"><span class="display">Valet<br>Pro</span></div>
+          <div class="work__body">
+            <p class="mono dim small">01 · Mobile app</p>
+            <h3 class="display h3">ValetPro</h3>
+            <p class="serif">Enterprise parking, in your pocket.</p>
+            <p>An enterprise parking valet mobile application built with React Native and Expo.</p>
+            <p class="mono dim small">react native · expo · typescript</p>
+            <p class="work__links mono">
+              <a href="https://github.com/biniam1211/ValetPro" target="_blank" rel="noopener" class="accent">source ↗</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="work__item">
+          <div class="work__media work__media--type"><span class="display">After<br>Care</span></div>
+          <div class="work__body">
+            <p class="mono dim small">02 · Mission</p>
+            <h3 class="display h3">AfterCare</h3>
+            <p>Child-welfare and foster care resources in one place, searchable by zip code.</p>
+            <p class="work__links mono">
+              <a href="#aftercare" class="accent">read ↓</a>
+              <a href="https://github.com/biniam1211/After_care" target="_blank" rel="noopener">source ↗</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="work__item">
+          <div class="work__media work__media--type"><span class="display">OC<br>Sites</span></div>
+          <div class="work__body">
+            <p class="mono dim small">03 · Client work</p>
+            <h3 class="display h3">OC Landing Pages</h3>
+            <p>Websites that get Orange County businesses found on Google and in AI search.</p>
+            <p class="work__links mono">
+              <a href="https://github.com/biniam1211/oc-landing-page" target="_blank" rel="noopener" class="accent">source ↗</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="work__item">
+          <a class="work__media" href="https://todolistapp-biniam1211.vercel.app/" target="_blank" rel="noopener" aria-label="Open Task Management App">
+            <img src="./assets/todolist.png" alt="Task Management App on laptop, tablet and phone" loading="lazy" width="1280" height="720">
+          </a>
+          <div class="work__body">
+            <p class="mono dim small">04 · Web app · first project</p>
+            <h3 class="display h3">Task Management App</h3>
+            <p>Full CRUD task manager in vanilla JavaScript. The bootcamp project that started it.</p>
+            <p class="work__links mono">
+              <a href="https://todolistapp-biniam1211.vercel.app/" target="_blank" rel="noopener" class="accent">live ↗</a>
+              <a href="https://github.com/biniam1211/Generation_Todo_List_App" target="_blank" rel="noopener">source ↗</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="work__item">
+          <div class="work__media work__media--type"><span class="display">AI/<br>Cloud</span></div>
+          <div class="work__body">
+            <p class="mono dim small">05 · AI / Cloud</p>
+            <h3 class="display h3">AWS Bedrock CDK App</h3>
+            <p>Infrastructure as code with AWS CDK and Amazon Bedrock for deploying AI models.</p>
+            <p class="work__links mono">
+              <a href="https://github.com/biniam1211/cdk-bedrock-app" target="_blank" rel="noopener" class="accent">source ↗</a>
+            </p>
+          </div>
+        </article>
+      </div>
+
+      <p class="label more__label">More on GitHub</p>
+      <ul class="more mono">
+        <li><a href="https://github.com/biniam1211/Abyssinia-Ethiopian-Restaurant" target="_blank" rel="noopener"><span>Abyssinia Ethiopian Restaurant</span><span class="dim">typescript</span><span class="accent">↗</span></a></li>
+        <li><a href="https://github.com/biniam1211/star-store" target="_blank" rel="noopener"><span>Star Store</span><span class="dim">typescript</span><span class="accent">↗</span></a></li>
+        <li><a href="https://github.com/biniam1211/-plan-the-date" target="_blank" rel="noopener"><span>Plan the Date</span><span class="dim">typescript</span><span class="accent">↗</span></a></li>
+        <li><a href="https://github.com/biniam1211/The-Angle-BOOK-Club-" target="_blank" rel="noopener"><span>The Angle Book Club</span><span class="dim">typescript</span><span class="accent">↗</span></a></li>
+        <li><a href="https://github.com/biniam1211/Clean" target="_blank" rel="noopener"><span>Clean</span><span class="dim">typescript</span><span class="accent">↗</span></a></li>
+        <li><a href="https://calculator-mu-kohl.vercel.app/" target="_blank" rel="noopener"><span>Calculator</span><span class="dim">javascript · live</span><span class="accent">↗</span></a></li>
+        <li><a href="https://github.com/biniam1211?tab=repositories" target="_blank" rel="noopener"><span>All repositories</span><span class="dim">github.com/biniam1211</span><span class="accent">↗</span></a></li>
+      </ul>
+    </section>
+
+    <!-- ═══ 06 OFFERS ═══ -->
+    <section id="offers" class="stage section" data-stage="06 Offers">
+      <header class="section__head">
+        <p class="label">06 / Work with me</p>
+        <div class="section__title-row">
+          <h2 class="display h2">Pick a door.</h2>
+          <span class="mono dim">3 ways in</span>
+        </div>
+      </header>
+
+      <div class="offers">
+        <article class="offer">
+          <p class="offer__n mono accent">A</p>
+          <p class="label">For local business owners</p>
+          <h3 class="display h3">Get found online.</h3>
+          <p>Being good isn't enough. You have to be findable.</p>
+          <ul class="offer__list mono">
+            <li>fast mobile website</li>
+            <li>Google Business Profile cleanup</li>
+            <li>set up so AI search can read it</li>
+            <li>one clear button: call or book</li>
+            <li>flat price, fixed timeline</li>
+          </ul>
+          <a href="mailto:biniamefrem1211@gmail.com?subject=SITE%20%E2%80%94%20free%203-point%20audit&body=Business%20name%3A%0ACity%3A%0AWebsite%20(if%20any)%3A" class="box-btn box-btn--accent mono">Get a free 3-point audit →</a>
+          <p class="mono dim small">or DM <strong>SITE</strong> to @bini_lele</p>
+        </article>
+
+        <article class="offer">
+          <p class="offer__n mono accent">B</p>
+          <p class="label">For anyone starting from zero</p>
+          <h3 class="display h3">Learn AI.</h3>
+          <p>AI won't replace you. Someone using AI will.</p>
+          <ul class="offer__list mono">
+            <li>free AZ-900 study pack</li>
+            <li>AI Prompt Vault: 124 prompts</li>
+            <li>AI Fluency: 175 pages, the 4D framework</li>
+            <li>delegation · description · discernment · diligence</li>
+          </ul>
+          <a href="https://stan.store/Bini_lele" target="_blank" rel="noopener" class="box-btn box-btn--accent mono">Open the store ↗</a>
+          <p class="mono dim small">or comment <strong>AZURE</strong> on any post</p>
+        </article>
+
+        <article class="offer">
+          <p class="offer__n mono accent">C</p>
+          <p class="label">For schools, nonprofits, brands</p>
+          <h3 class="display h3">Talks &amp; partners.</h3>
+          <p>Nobody can lay off what you know.</p>
+          <ul class="offer__list mono">
+            <li>talks: circus to code, foster care to AI</li>
+            <li>AI workshops for students and teams</li>
+            <li>AfterCare pilots and funding</li>
+            <li>brand partnerships that fit</li>
+          </ul>
+          <a href="mailto:biniamefrem1211@gmail.com?subject=Speaking%20%2F%20partnership" class="box-btn box-btn--accent mono">Send an invite →</a>
+          <p class="mono dim small">English · Amharic · Tigrinya · Spanish</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ═══ 07 BELIEFS ═══ -->
+    <section id="beliefs" class="stage section" data-stage="07 Beliefs">
+      <header class="section__head">
+        <p class="label">07 / What I believe</p>
+      </header>
+      <ul class="beliefs">
+        <li><span class="mono dim">01</span><p class="display">Where you start isn't the ending.</p></li>
+        <li><span class="mono dim">02</span><p class="display">You don't need permission. You need a plan and a few hours a night.</p></li>
+        <li><span class="mono dim">03</span><p class="display">AI won't replace you. <span class="accent">Someone using AI will.</span></p></li>
+        <li><span class="mono dim">04</span><p class="display">Being good isn't enough. You have to be findable.</p></li>
+        <li><span class="mono dim">05</span><p class="display">Nobody can lay off what you know.</p></li>
+      </ul>
+
+      <div class="against">
+        <p class="label">What I'm against</p>
+        <ul class="mono">
+          <li>fake gurus with rented Lamborghinis</li>
+          <li>"learn to code in 30 days" lies</li>
+          <li>small businesses ripped off for bad websites</li>
+          <li>young people aging out with nobody to ask</li>
+        </ul>
+      </div>
+
+      <div class="credentials">
+        <p class="label">Paper trail</p>
+        <ul class="certs">
+          <li><span class="mono dim">2025</span><span class="certs__name">Google AI Essentials</span><span class="mono dim">Google / Coursera · valid to 2028</span></li>
+          <li><span class="mono dim">—</span><span class="certs__name">Junior Web Developer, full-stack</span><span class="mono dim">Generation USA</span></li>
+          <li><span class="mono dim">—</span><span class="certs__name">Computer Science coursework</span><span class="mono dim">Fullerton College</span></li>
+          <li><span class="mono dim">2022</span><span class="certs__name">JavaScript</span><span class="mono dim">W3Schools</span></li>
+          <li><span class="mono dim">2022</span><span class="certs__name">Code Foundations · HTML · CSS · JavaScript · Bootstrap · Command Line</span><span class="mono dim">Codecademy · 7 courses</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ═══ 08 CONTACT ═══ -->
+    <section id="contact" class="stage section contact" data-stage="08 Contact">
+      <p class="label">08 / Contact</p>
+      <h2 class="display contact__big">Let's build<br><span class="accent">something.</span></h2>
+      <p class="contact__sub">A site, a talk, a partnership, or just your story. Reply to every message. That's the rule.</p>
+
+      <div class="contact__grid">
+        <ul class="contact__links mono">
+          <li><span class="dim">email</span><a href="mailto:biniamefrem1211@gmail.com">biniamefrem1211@gmail.com ↗</a></li>
+          <li><span class="dim">linkedin</span><a href="https://www.linkedin.com/in/biniam-efrem-910aab209" target="_blank" rel="noopener">in/biniam-efrem ↗</a></li>
+          <li><span class="dim">tiktok</span><a href="https://www.tiktok.com/@bini_lele" target="_blank" rel="noopener">@bini_lele ↗</a></li>
+          <li><span class="dim">instagram</span><a href="https://www.instagram.com/bini_lele" target="_blank" rel="noopener">@bini_lele ↗</a></li>
+          <li><span class="dim">youtube</span><a href="https://www.youtube.com/@BiniamAI" target="_blank" rel="noopener">@BiniamAI ↗</a></li>
+          <li><span class="dim">store</span><a href="https://stan.store/Bini_lele" target="_blank" rel="noopener">stan.store/Bini_lele ↗</a></li>
+          <li><span class="dim">github</span><a href="https://github.com/biniam1211" target="_blank" rel="noopener">biniam1211 ↗</a></li>
+        </ul>
+
+        <form class="form" id="contactForm" novalidate>
+          <fieldset class="field">
+            <legend class="mono dim">I'm reaching out about</legend>
+            <div class="pills">
+              <label><input type="radio" name="topic" value="A website for my business" checked><span>a website</span></label>
+              <label><input type="radio" name="topic" value="Learning AI"><span>learning AI</span></label>
+              <label><input type="radio" name="topic" value="AfterCare partnership"><span>AfterCare</span></label>
+              <label><input type="radio" name="topic" value="Speaking / workshop"><span>a talk</span></label>
+              <label><input type="radio" name="topic" value="A role or engineering work"><span>a role</span></label>
+            </div>
+          </fieldset>
+          <label class="field"><span class="mono dim">name</span><input type="text" name="name" required autocomplete="name"></label>
+          <label class="field"><span class="mono dim">message</span><textarea name="message" rows="4" required></textarea></label>
+          <button type="submit" class="box-btn box-btn--accent mono">POST /message →</button>
+          <p class="mono dim small" id="formNote">Opens your email app with this filled in.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot mono">
+    <a href="#intake" aria-label="Back to top">^ top</a>
+    <span>© <span id="year">2026</span> Biniam Efrem · bini_lele · Same kid. Different decision.</span>
+    <span id="footTrace">BE-00000000</span>
+  </footer>
+
+  <!-- ═══ SKIM (10-second version) ═══ -->
+  <dialog class="sheet" id="skim" aria-labelledby="skimTitle">
+    <div class="sheet__inner">
+      <p class="label">Skim · 10 seconds</p>
+      <h2 class="display h2" id="skimTitle">The short version.</h2>
+      <ul class="skim mono">
+        <li><span class="dim">who</span><span>Biniam Efrem · @bini_lele · Los Angeles</span></li>
+        <li><span class="dim">route</span><span>Ethiopian circus kid → Brazil at 12 → US foster care → janitor → self-taught coder → AI engineer</span></li>
+        <li><span class="dim">now</span><span>Agentic Full-Cycle Engineer, MindHYVE.ai</span></li>
+        <li><span class="dim">builds</span><span>AI agents · web &amp; mobile apps · websites for local business</span></li>
+        <li><span class="dim">mission</span><span>AfterCare: resources for foster youth, by zip code</span></li>
+        <li><span class="dim">teaches</span><span>AI for people starting from zero, in 4 languages</span></li>
+        <li><span class="dim">ask</span><span><a class="accent" href="mailto:biniamefrem1211@gmail.com">biniamefrem1211@gmail.com</a></span></li>
+      </ul>
+      <button class="box-btn mono" type="button" data-close>close · esc</button>
+    </div>
+  </dialog>
+
+  <!-- ═══ COMMAND MENU ═══ -->
+  <dialog class="sheet sheet--cmd" id="cmd" aria-label="Command menu">
+    <div class="sheet__inner">
+      <input class="cmd__input mono" id="cmdInput" type="text" placeholder="Type to jump: story, aftercare, sites, store…" autocomplete="off" aria-label="Search commands">
+      <ul class="cmd__list mono" id="cmdList" role="listbox"></ul>
+      <p class="mono dim small">↑↓ to move · enter to go · esc to close</p>
+    </div>
+  </dialog>
+
+  <script src="main.js" defer></script>
 </body>
 </html>
