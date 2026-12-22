@@ -3,15 +3,57 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Biniam Efrem | Agentic Full-Cycle Engineer at MindHYVE.ai</title>
-  <meta name="description" content="Biniam Efrem — Agentic Full-Cycle Engineer at MindHYVE.ai, Los Angeles. AI agents, security, web and mobile apps, from idea to production.">
+  <title>Biniam Efrem (bini_lele) | Circus kid to AI engineer</title>
+  <meta name="description" content="Biniam Efrem, @bini_lele. Circus kid from Ethiopia, foster care, janitor, now Agentic Full-Cycle Engineer at MindHYVE.ai. I teach AI, build websites that get local businesses found, and I'm building AfterCare for foster youth.">
+  <meta name="author" content="Biniam Efrem">
+  <meta name="theme-color" content="#0D0C0A">
+  <link rel="canonical" href="https://biniam1211.github.io/my-portfolio/">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Biniam Efrem (bini_lele) | Circus kid to AI engineer">
+  <meta property="og:description" content="Circus kid. Foster care. Janitor. AI engineer. Same kid. Different decision.">
+  <meta property="og:url" content="https://biniam1211.github.io/my-portfolio/">
+  <meta property="og:image" content="https://biniam1211.github.io/my-portfolio/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Biniam Efrem (bini_lele)">
+  <meta name="twitter:description" content="Circus kid. Foster care. Janitor. AI engineer.">
+  <meta name="twitter:image" content="https://biniam1211.github.io/my-portfolio/assets/og.png">
+
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="./assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="./assets/favicon.png">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Instrument+Serif:ital@0;1&family=Martian+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Instrument+Serif:ital@0;1&family=Martian+Mono:wght@300;400;500&family=Noto+Sans+Ethiopic:wght@600&display=swap" rel="stylesheet">
   <link rel="preconnect" href="https://api.fontshare.com">
   <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Biniam Efrem",
+    "alternateName": "bini_lele",
+    "url": "https://biniam1211.github.io/my-portfolio/",
+    "jobTitle": "Agentic Full-Cycle Engineer",
+    "worksFor": { "@type": "Organization", "name": "MindHYVE.ai", "url": "https://mindhyve.ai" },
+    "homeLocation": { "@type": "Place", "name": "Los Angeles, California" },
+    "knowsLanguage": ["Amharic", "Tigrinya", "English", "Spanish"],
+    "knowsAbout": ["Artificial intelligence", "AI agents", "Cybersecurity", "Web development", "React Native", "Local SEO"],
+    "sameAs": [
+      "https://www.linkedin.com/in/biniam-efrem-910aab209",
+      "https://github.com/biniam1211",
+      "https://www.tiktok.com/@bini_lele",
+      "https://www.instagram.com/bini_lele",
+      "https://www.youtube.com/@BiniamAI",
+      "https://stan.store/Bini_lele"
+    ]
+  }
+  </script>
   <script>
     (function () {
       var t = localStorage.getItem('theme');
@@ -20,18 +62,17 @@
   </script>
 </head>
 <body>
+  <a href="#main" class="skip">Skip to content</a>
 
   <!-- ═══ TOP BAR ═══ -->
   <header class="topbar">
     <a href="#intake" class="topbar__name">Biniam Efrem</a>
     <nav class="topbar__nav" aria-label="Primary">
-      <a href="#about" class="chip">About</a>
-      <a href="#experience" class="chip">Experience</a>
-      <a href="#work" class="chip">Work</a>
+      <button class="chip chip--solid" id="skimBtn" type="button">Skim · 10s</button>
+      <button class="chip" id="cmdBtn" type="button" aria-label="Open command menu"><kbd>⌘K</kbd> Menu</button>
       <button class="chip" id="themeToggle" type="button" aria-label="Toggle light and dark theme">
         <span aria-hidden="true">✳</span> <span id="themeLabel">Light</span>
       </button>
-      <a href="./assets/Biniam efrem Resume.pdf" target="_blank" rel="noopener" class="chip chip--solid">Resume ↗</a>
       <a href="#contact" class="topbar__contact">Contact</a>
     </nav>
   </header>
@@ -41,64 +82,77 @@
     <div class="rail__label"><span id="railStage">01 Intake</span><span class="rail__time" id="railTime">in view 00:00.0</span></div>
     <div class="rail__track">
       <span class="rail__progress" id="railProgress"></span>
-      <a href="#intake" class="rail__tick" data-stage="01 Intake"></a>
-      <a href="#about" class="rail__tick" data-stage="02 Profile"></a>
-      <a href="#experience" class="rail__tick" data-stage="03 Experience"></a>
-      <a href="#work" class="rail__tick" data-stage="04 Work"></a>
-      <a href="#certs" class="rail__tick" data-stage="05 Credentials"></a>
-      <a href="#contact" class="rail__tick" data-stage="06 Contact"></a>
+      <a href="#intake" class="rail__tick" tabindex="-1"></a>
+      <a href="#route" class="rail__tick" tabindex="-1"></a>
+      <a href="#now" class="rail__tick" tabindex="-1"></a>
+      <a href="#aftercare" class="rail__tick" tabindex="-1"></a>
+      <a href="#work" class="rail__tick" tabindex="-1"></a>
+      <a href="#offers" class="rail__tick" tabindex="-1"></a>
+      <a href="#beliefs" class="rail__tick" tabindex="-1"></a>
+      <a href="#contact" class="rail__tick" tabindex="-1"></a>
     </div>
   </aside>
 
-  <main>
+  <main id="main">
 
-    <!-- ═══ 01 INTAKE / HERO ═══ -->
+    <!-- ═══ 01 INTAKE ═══ -->
     <section id="intake" class="hero stage" data-stage="01 Intake">
       <div class="trace mono">
-        <p>TRACE <span id="traceId">BE-00000000</span> · stage 01 · intake — your visit has been received.</p>
+        <p><span class="ethi" lang="am">ሰላም</span> · TRACE <span id="traceId">BE-00000000</span> · stage 01 · intake. Yo, what's good.</p>
         <p>viewport <span id="vp">—</span> · tz <span id="tz">—</span> · <span id="today">—</span> · pointer: <span id="ptr">—</span></p>
       </div>
 
       <div class="hero__grid">
         <div class="hero__main">
+          <p class="hero__handle mono"><a href="https://www.instagram.com/bini_lele" target="_blank" rel="noopener">@bini_lele</a> · Los Angeles</p>
           <h1 class="hero__name display">Biniam<br>Efrem</h1>
           <p class="hero__tagline display">
-            Full-cycle, agentic.<br>
-            Idea to production.<br>
-            <span class="accent">Web, mobile, AI.</span>
+            Circus kid. Foster&nbsp;care.<br>
+            Janitor. <span class="accent">AI engineer.</span>
           </p>
 
           <p class="hero__route">
             <span class="mono dim">route →</span>
-            <span class="hero__role display" id="role">Agentic Full-Cycle Engineer</span><span class="caret"></span>
+            <span class="hero__role display" id="role">Agentic Full-Cycle Engineer</span><span class="caret" aria-hidden="true"></span>
           </p>
 
           <p class="hero__intro">
-            Agentic Full-Cycle Engineer at <a href="https://mindhyve.ai" target="_blank" rel="noopener" class="link">MindHYVE.ai</a>,
-            based in Los Angeles. I started in frontend and now take products the whole way: AI agents,
-            web and mobile apps, cloud and the security around them.
+            Agentic Full-Cycle Engineer at <a href="https://mindhyve.ai" target="_blank" rel="noopener" class="link">MindHYVE.ai</a>.
+            I learned to code on night shifts with no degree and no connections. Now I build AI,
+            <a href="#offers" class="link">teach it to people starting from zero</a>, build websites that get local
+            businesses found, and I'm building <a href="#aftercare" class="link">AfterCare</a> for foster youth.
           </p>
 
           <ul class="stats">
-            <li><span class="mono">12+</span><span>projects<br>built</span><a href="#work" class="mono accent">cf. stage 04</a></li>
-            <li><span class="mono">09</span><span>certifications<br>earned</span><a href="#certs" class="mono accent">cf. stage 05</a></li>
-            <li><span class="mono">04</span><span>languages<br>spoken</span><a href="#about" class="mono accent">cf. stage 02</a></li>
+            <li><span class="mono">03</span><span>continents<br>lived on</span><a href="#route" class="mono accent">cf. stage 02</a></li>
+            <li><span class="mono">04</span><span>languages<br>spoken</span><a href="#route" class="mono accent">cf. stage 02</a></li>
+            <li><span class="mono">12+</span><span>projects<br>built</span><a href="#work" class="mono accent">cf. stage 05</a></li>
           </ul>
         </div>
 
         <figure class="hero__subject">
           <div class="subject">
-            <img src="./assets/favicon.png" alt="Biniam Efrem logo mark">
+            <svg class="subject__route" viewBox="0 0 300 300" aria-hidden="true">
+              <path id="routePath" d="M40 230 C 70 120, 120 260, 150 160 S 230 60, 260 70" fill="none" />
+              <circle cx="40" cy="230" r="4" /><circle cx="95" cy="190" r="4" /><circle cx="150" cy="160" r="4" /><circle cx="205" cy="98" r="4" /><circle cx="260" cy="70" r="6" class="end" />
+            </svg>
+            <ul class="subject__stops mono" aria-hidden="true">
+              <li style="--x:4%;--y:82%">Addis</li>
+              <li style="--x:22%;--y:52%">Brazil</li>
+              <li style="--x:53%;--y:56%">Foster</li>
+              <li style="--x:72%;--y:30%">Night shift</li>
+              <li style="--x:80%;--y:4%" class="accent">AGI</li>
+            </ul>
             <span class="subject__corner subject__corner--tl"></span>
             <span class="subject__corner subject__corner--br"></span>
           </div>
-          <figcaption class="mono dim">subject: BE · same ink as the system.</figcaption>
+          <figcaption class="mono dim">subject: one route · Addis Ababa → Los Angeles.</figcaption>
         </figure>
       </div>
 
       <div class="hero__cta">
-        <a href="#contact" class="box-btn box-btn--accent mono">POST /contact</a>
-        <a href="#work" class="box-btn mono">▸ view work</a>
+        <a href="#offers" class="box-btn box-btn--accent mono">GET /work-with-me</a>
+        <a href="#route" class="box-btn mono">▸ the real story</a>
       </div>
     </section>
 
@@ -106,100 +160,198 @@
     <div class="marquee" aria-hidden="true">
       <div class="marquee__row">
         <div class="marquee__inner">
-          <span>Frontend</span><i>→</i><span>AI Agents</span><i>→</i><span>Security</span><i>→</i><span>Cloud</span><i>→</i>
-          <span>Frontend</span><i>→</i><span>AI Agents</span><i>→</i><span>Security</span><i>→</i><span>Cloud</span><i>→</i>
+          <span>Circus</span><i>→</i><span>Foster care</span><i>→</i><span>Janitor</span><i>→</i><span>Night shifts</span><i>→</i><span>AI engineer</span><i>→</i>
+          <span>Circus</span><i>→</i><span>Foster care</span><i>→</i><span>Janitor</span><i>→</i><span>Night shifts</span><i>→</i><span>AI engineer</span><i>→</i>
         </div>
       </div>
       <div class="marquee__row marquee__row--reverse">
         <div class="marquee__inner outline">
-          <span>Production</span><i>→</i><span>Idea</span><i>→</i><span>Design</span><i>→</i><span>Defense</span><i>→</i>
-          <span>Production</span><i>→</i><span>Idea</span><i>→</i><span>Design</span><i>→</i><span>Defense</span><i>→</i>
+          <span>Same kid</span><i>→</i><span>Different decision</span><i>→</i><span>Same kid</span><i>→</i><span>Different decision</span><i>→</i>
+          <span>Same kid</span><i>→</i><span>Different decision</span><i>→</i><span>Same kid</span><i>→</i><span>Different decision</span><i>→</i>
         </div>
       </div>
     </div>
 
-    <!-- ═══ 02 PROFILE ═══ -->
-    <section id="about" class="stage section" data-stage="02 Profile">
+    <!-- ═══ 02 ROUTE ═══ -->
+    <section id="route" class="stage section" data-stage="02 Route">
       <header class="section__head">
-        <p class="label">02 / Profile</p>
+        <p class="label">02 / Route</p>
         <div class="section__title-row">
-          <h2 class="display h2">One engineer. Four layers.</h2>
-          <span class="mono dim">4 lanes · one owner</span>
+          <h2 class="display h2">Where you start isn't the ending.</h2>
+          <span class="mono dim">8 stops · 3 continents</span>
         </div>
       </header>
 
-      <div class="about">
-        <div class="about__text">
-          <p>
-            I'm an <strong>Agentic Full-Cycle Engineer</strong> at <a href="https://mindhyve.ai" target="_blank" rel="noopener" class="link">MindHYVE.ai</a>
-            in Newport Beach, working where AI, security and product engineering meet. I help build
-            <a href="#experience" class="link">domain-specific AGI agents</a> and the infrastructure they run on,
-            and outside of that I ship <a href="#work" class="link">web and mobile apps</a> end to end.
-          </p>
-          <p>
-            My path started in <a href="#work" class="link">frontend development</a> and grew into AI and security.
-            That gives me a rare angle: I care how a product feels to the person using it
-            <em class="serif">and</em> how it holds up when someone tries to break it.
-          </p>
-          <p class="mono dim small">
-            languages · Amharic (native) · Tigrinya (native) · English (professional) · Spanish (working)
-          </p>
-        </div>
-
-        <dl class="lanes">
-          <div><dt class="label">AI &amp; Agents</dt><dd class="mono">aws bedrock · llms · prompt engineering · agi systems</dd></div>
-          <div><dt class="label">Security</dt><dd class="mono">threat detection · cloud security · secure design</dd></div>
-          <div><dt class="label">Cloud &amp; Tools</dt><dd class="mono">aws cdk · git · cli · npm</dd></div>
-          <div><dt class="label">Web &amp; Mobile</dt><dd class="mono">react · react native · expo · typescript · javascript · node · python</dd></div>
-        </dl>
-      </div>
+      <ol class="route">
+        <li class="route__stop">
+          <span class="route__n mono">01</span>
+          <div>
+            <p class="route__where mono dim">Ethiopia</p>
+            <h3 class="display h3">The circus</h3>
+            <p>Acrobatics, dancing, performance after school every day, while working at a furniture shop for money. My mom was against it. I kept going.</p>
+          </div>
+        </li>
+        <li class="route__stop">
+          <span class="route__n mono">02</span>
+          <div>
+            <p class="route__where mono dim">Brazil · age 12</p>
+            <h3 class="display h3">Thousands of people a night</h3>
+            <p>A six-month professional show. Lights, crowds, a paycheck bigger than most adults back home. I thought I had it figured out.</p>
+          </div>
+        </li>
+        <li class="route__stop">
+          <span class="route__n mono">03</span>
+          <div>
+            <p class="route__where mono dim">United States</p>
+            <h3 class="display h3">Foster care</h3>
+            <p>No family here. New country, no English. My foster family spoke Spanish, so I learned that first. I finished high school in the system and aged out at 18.</p>
+          </div>
+        </li>
+        <li class="route__stop">
+          <span class="route__n mono">04</span>
+          <div>
+            <p class="route__where mono dim">First job</p>
+            <h3 class="display h3">Janitor. $10 an hour.</h3>
+            <p>From performing for thousands to cleaning toilets on night shifts where nobody knew my name. It got dark. Then I googled "highest paying jobs".</p>
+          </div>
+        </li>
+        <li class="route__stop">
+          <span class="route__n mono">05</span>
+          <div>
+            <p class="route__where mono dim">Self-taught</p>
+            <h3 class="display h3">Rejected. Rejected. Rejected.</h3>
+            <p>YouTube, freeCodeCamp, Codecademy, then the Generation USA full-stack bootcamp. Built projects, applied everywhere. Nobody hired me. I didn't stop.</p>
+          </div>
+        </li>
+        <li class="route__stop">
+          <span class="route__n mono">06</span>
+          <div>
+            <p class="route__where mono dim">Fullerton College · night shifts</p>
+            <h3 class="display h3">Code at the security desk</h3>
+            <p>Computer Science by day. Security guard by night, laptop open in an empty lobby, coding until sunrise. That's how I got my first internship.</p>
+          </div>
+        </li>
+        <li class="route__stop">
+          <span class="route__n mono">07</span>
+          <div>
+            <p class="route__where mono dim">Irvine</p>
+            <h3 class="display h3">"Learn AI. Everything."</h3>
+            <p>Working the front desk of a high-rise, a CEO saw me coding and asked my story. His advice: learn AI, all of it, and adapt fast. That was before AI blew up. I said yes.</p>
+          </div>
+        </li>
+        <li class="route__stop route__stop--now">
+          <span class="route__n mono accent">08</span>
+          <div>
+            <p class="route__where mono accent">Now</p>
+            <h3 class="display h3">Building AGI</h3>
+            <p>Agentic Full-Cycle Engineer at MindHYVE.ai, building production AI systems. Same kid. Different decision.</p>
+          </div>
+        </li>
+      </ol>
+      <p class="route__sign serif">"Same kid. Different decision."</p>
     </section>
 
-    <!-- ═══ 03 EXPERIENCE ═══ -->
-    <section id="experience" class="stage section" data-stage="03 Experience">
+    <!-- ═══ 03 NOW ═══ -->
+    <section id="now" class="stage section" data-stage="03 Now">
       <header class="section__head">
-        <p class="label">03 / Experience</p>
+        <p class="label">03 / Now</p>
         <div class="section__title-row">
-          <h2 class="display h2">Where the work happened.</h2>
-          <span class="mono dim">2022 → now</span>
+          <h2 class="display h2">Four lanes. One owner.</h2>
+          <span class="mono dim">engineer · teacher · builder · founder</span>
         </div>
       </header>
 
       <ol class="rows">
         <li class="row">
           <span class="row__idx mono">01</span>
-          <span class="row__when mono">2024 — present</span>
+          <span class="row__when mono">now</span>
           <div class="row__main">
             <h3 class="display h3">Agentic Full-Cycle Engineer</h3>
             <p class="row__org mono accent">MindHYVE.ai · Newport Beach, CA</p>
-            <p>Building domain-specific AGI agents and secure AI infrastructure, full cycle: from idea to production. Agentic systems and autonomous cybersecurity threat detection on the HYVE-Fusion cognitive engine.</p>
+            <p>Domain-specific AGI agents and the secure infrastructure they run on, owned from idea to production. Agentic systems and autonomous threat detection on the HYVE-Fusion cognitive engine.</p>
           </div>
         </li>
         <li class="row">
           <span class="row__idx mono">02</span>
-          <span class="row__when mono">Irvine, CA</span>
+          <span class="row__when mono">now</span>
           <div class="row__main">
-            <h3 class="display h3">Engineer</h3>
-            <p class="row__org mono accent">DV8 Infosystems</p>
-            <p>AI-powered software, cloud services and cybersecurity infrastructure. Industry-specific AI systems for healthcare, legal and education.</p>
+            <h3 class="display h3">Creator &amp; AI teacher</h3>
+            <p class="row__org mono accent"><a href="https://www.tiktok.com/@bini_lele" target="_blank" rel="noopener">@bini_lele</a> · TikTok · Instagram · YouTube</p>
+            <p>Free, honest AI and tech steps for people starting from zero: immigrants, first-gen, foster youth, anyone stuck in a dead-end job. In English, Amharic and Tigrinya.</p>
           </div>
         </li>
         <li class="row">
           <span class="row__idx mono">03</span>
-          <span class="row__when mono">2022 — present</span>
+          <span class="row__when mono">now</span>
           <div class="row__main">
-            <h3 class="display h3">Web &amp; Mobile Developer</h3>
-            <p class="row__org mono accent">Independent / Client work</p>
-            <p>Websites, branded content and apps for professionals and small businesses, from landing pages to a React Native valet parking app. Started as a Generation USA Junior Web Developer graduate.</p>
+            <h3 class="display h3">Websites for local business</h3>
+            <p class="row__org mono accent">Orange County · LA</p>
+            <p>Fast mobile sites that show up on Google and in AI search, with one clear button to call or book. For owners who want customers, not a tech headache.</p>
+          </div>
+        </li>
+        <li class="row">
+          <span class="row__idx mono">04</span>
+          <span class="row__when mono">building</span>
+          <div class="row__main">
+            <h3 class="display h3">Founder, AfterCare</h3>
+            <p class="row__org mono accent">For foster youth</p>
+            <p>Every child-welfare resource in one place, found by zip code. Built by someone who aged out of the system. <a href="#aftercare" class="link">More below.</a></p>
+          </div>
+        </li>
+        <li class="row row--past">
+          <span class="row__idx mono">05</span>
+          <span class="row__when mono">before</span>
+          <div class="row__main">
+            <h3 class="display h3">Engineer · DV8 Infosystems</h3>
+            <p class="row__org mono dim">Irvine, CA</p>
+            <p>AI-powered software, cloud services and security infrastructure for healthcare, legal and education.</p>
           </div>
         </li>
       </ol>
     </section>
 
-    <!-- ═══ 04 WORK ═══ -->
-    <section id="work" class="stage section" data-stage="04 Work">
+    <!-- ═══ 04 AFTERCARE ═══ -->
+    <section id="aftercare" class="stage section mission" data-stage="04 AfterCare">
       <header class="section__head">
-        <p class="label">04 / Systems shipped</p>
+        <p class="label">04 / Mission</p>
+        <div class="section__title-row">
+          <h2 class="display h2">AfterCare.</h2>
+          <span class="mono dim">never for sale</span>
+        </div>
+      </header>
+
+      <div class="mission__grid">
+        <div class="mission__lead">
+          <p class="display mission__big">Young people age out with <span class="accent">nobody to ask.</span></p>
+          <p class="serif">I was one of them.</p>
+        </div>
+        <div class="mission__body">
+          <p>
+            Foster youth and the social workers who support them have to dig through dozens of separate
+            sites to find help. AfterCare puts child-welfare and foster care resources in one place,
+            so you can find them, read them and act on them in one click.
+          </p>
+          <ul class="mission__list mono">
+            <li><span class="accent">→</span> resources in one place, not twenty tabs</li>
+            <li><span class="accent">→</span> lookup by zip code, because help changes city to city</li>
+            <li><span class="accent">→</span> built by someone who aged out of the system</li>
+            <li><span class="accent">→</span> safety first: no foster home addresses, ever</li>
+          </ul>
+          <p class="mission__ask">
+            <strong>Looking for pilot partners:</strong> child-welfare agencies, schools, nonprofits and funders.
+          </p>
+          <div class="mission__cta">
+            <a href="mailto:biniamefrem1211@gmail.com?subject=AfterCare%20partnership" class="box-btn box-btn--accent mono">POST /partner</a>
+            <a href="https://github.com/biniam1211/After_care" target="_blank" rel="noopener" class="box-btn mono">source ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ 05 WORK ═══ -->
+    <section id="work" class="stage section" data-stage="05 Work">
+      <header class="section__head">
+        <p class="label">05 / Systems shipped</p>
         <div class="section__title-row">
           <h2 class="display h2">Built. Deployed. Live.</h2>
           <span class="mono dim">12+ entries</span>
@@ -210,7 +362,7 @@
         <article class="work__item work__item--wide">
           <div class="work__media work__media--type"><span class="display">Valet<br>Pro</span></div>
           <div class="work__body">
-            <p class="mono dim small">00 · Mobile app · 2026</p>
+            <p class="mono dim small">01 · Mobile app</p>
             <h3 class="display h3">ValetPro</h3>
             <p class="serif">Enterprise parking, in your pocket.</p>
             <p>An enterprise parking valet mobile application built with React Native and Expo.</p>
@@ -222,14 +374,38 @@
         </article>
 
         <article class="work__item">
-          <a class="work__media" href="https://todolistapp-biniam1211.vercel.app/" target="_blank" rel="noopener">
-            <img src="./assets/todolist.png" alt="Task Management App screenshot" loading="lazy">
+          <div class="work__media work__media--type"><span class="display">After<br>Care</span></div>
+          <div class="work__body">
+            <p class="mono dim small">02 · Mission</p>
+            <h3 class="display h3">AfterCare</h3>
+            <p>Child-welfare and foster care resources in one place, searchable by zip code.</p>
+            <p class="work__links mono">
+              <a href="#aftercare" class="accent">read ↓</a>
+              <a href="https://github.com/biniam1211/After_care" target="_blank" rel="noopener">source ↗</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="work__item">
+          <div class="work__media work__media--type"><span class="display">OC<br>Sites</span></div>
+          <div class="work__body">
+            <p class="mono dim small">03 · Client work</p>
+            <h3 class="display h3">OC Landing Pages</h3>
+            <p>Websites that get Orange County businesses found on Google and in AI search.</p>
+            <p class="work__links mono">
+              <a href="https://github.com/biniam1211/oc-landing-page" target="_blank" rel="noopener" class="accent">source ↗</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="work__item">
+          <a class="work__media" href="https://todolistapp-biniam1211.vercel.app/" target="_blank" rel="noopener" aria-label="Open Task Management App">
+            <img src="./assets/todolist.png" alt="Task Management App on laptop, tablet and phone" loading="lazy" width="1280" height="720">
           </a>
           <div class="work__body">
-            <p class="mono dim small">01 · Web app</p>
+            <p class="mono dim small">04 · Web app · first project</p>
             <h3 class="display h3">Task Management App</h3>
-                        <p>Full CRUD task manager with completion tracking and a clean interface, written in vanilla JavaScript (ES6).</p>
-            <p class="mono dim small">html · css · javascript · es6</p>
+            <p>Full CRUD task manager in vanilla JavaScript. The bootcamp project that started it.</p>
             <p class="work__links mono">
               <a href="https://todolistapp-biniam1211.vercel.app/" target="_blank" rel="noopener" class="accent">live ↗</a>
               <a href="https://github.com/biniam1211/Generation_Todo_List_App" target="_blank" rel="noopener">source ↗</a>
@@ -238,64 +414,13 @@
         </article>
 
         <article class="work__item">
-          <a class="work__media" href="https://calculator-mu-kohl.vercel.app/" target="_blank" rel="noopener">
-            <img src="./assets/calculator.png" alt="Calculator app screenshot" loading="lazy">
-          </a>
-          <div class="work__body">
-            <p class="mono dim small">02 · Web app</p>
-            <h3 class="display h3">Calculator</h3>
-            <p>Arithmetic, responsive layout and keyboard input.</p>
-            <p class="work__links mono">
-              <a href="https://calculator-mu-kohl.vercel.app/" target="_blank" rel="noopener" class="accent">live ↗</a>
-              <a href="https://github.com/biniam1211/calculator.git" target="_blank" rel="noopener">source ↗</a>
-            </p>
-          </div>
-        </article>
-
-        <article class="work__item">
           <div class="work__media work__media--type"><span class="display">AI/<br>Cloud</span></div>
           <div class="work__body">
-            <p class="mono dim small">03 · AI / Cloud</p>
+            <p class="mono dim small">05 · AI / Cloud</p>
             <h3 class="display h3">AWS Bedrock CDK App</h3>
-            <p>Infrastructure as code with AWS CDK and Amazon Bedrock for deploying AI models in the cloud.</p>
+            <p>Infrastructure as code with AWS CDK and Amazon Bedrock for deploying AI models.</p>
             <p class="work__links mono">
               <a href="https://github.com/biniam1211/cdk-bedrock-app" target="_blank" rel="noopener" class="accent">source ↗</a>
-            </p>
-          </div>
-        </article>
-
-        <article class="work__item">
-          <div class="work__media work__media--type"><span class="display">Client<br>Work</span></div>
-          <div class="work__body">
-            <p class="mono dim small">04 · Client work</p>
-            <h3 class="display h3">OC Landing Page</h3>
-            <p>Conversion-focused landing page for an Orange County client.</p>
-            <p class="work__links mono">
-              <a href="https://github.com/biniam1211/oc-landing-page" target="_blank" rel="noopener" class="accent">source ↗</a>
-            </p>
-          </div>
-        </article>
-
-        <article class="work__item">
-          <div class="work__media work__media--type"><span class="display">Full<br>Stack</span></div>
-          <div class="work__body">
-            <p class="mono dim small">05 · Full stack</p>
-            <h3 class="display h3">The Angle Book Club</h3>
-            <p>A TypeScript platform for community reading and discussion.</p>
-            <p class="work__links mono">
-              <a href="https://github.com/biniam1211/The-Angle-BOOK-Club-" target="_blank" rel="noopener" class="accent">source ↗</a>
-            </p>
-          </div>
-        </article>
-
-        <article class="work__item">
-          <div class="work__media work__media--type"><span class="display">This<br>Site</span></div>
-          <div class="work__body">
-            <p class="mono dim small">06 · Portfolio</p>
-            <h3 class="display h3">This Portfolio</h3>
-            <p>Hand-written HTML, CSS and JS. Two themes, a stage rail, no framework.</p>
-            <p class="work__links mono">
-              <a href="https://github.com/biniam1211/my-portfolio" target="_blank" rel="noopener" class="accent">source ↗</a>
             </p>
           </div>
         </article>
@@ -306,142 +431,177 @@
         <li><a href="https://github.com/biniam1211/Abyssinia-Ethiopian-Restaurant" target="_blank" rel="noopener"><span>Abyssinia Ethiopian Restaurant</span><span class="dim">typescript</span><span class="accent">↗</span></a></li>
         <li><a href="https://github.com/biniam1211/star-store" target="_blank" rel="noopener"><span>Star Store</span><span class="dim">typescript</span><span class="accent">↗</span></a></li>
         <li><a href="https://github.com/biniam1211/-plan-the-date" target="_blank" rel="noopener"><span>Plan the Date</span><span class="dim">typescript</span><span class="accent">↗</span></a></li>
-        <li><a href="https://github.com/biniam1211/After_care" target="_blank" rel="noopener"><span>After Care</span><span class="dim">javascript</span><span class="accent">↗</span></a></li>
+        <li><a href="https://github.com/biniam1211/The-Angle-BOOK-Club-" target="_blank" rel="noopener"><span>The Angle Book Club</span><span class="dim">typescript</span><span class="accent">↗</span></a></li>
         <li><a href="https://github.com/biniam1211/Clean" target="_blank" rel="noopener"><span>Clean</span><span class="dim">typescript</span><span class="accent">↗</span></a></li>
+        <li><a href="https://calculator-mu-kohl.vercel.app/" target="_blank" rel="noopener"><span>Calculator</span><span class="dim">javascript · live</span><span class="accent">↗</span></a></li>
         <li><a href="https://github.com/biniam1211?tab=repositories" target="_blank" rel="noopener"><span>All repositories</span><span class="dim">github.com/biniam1211</span><span class="accent">↗</span></a></li>
       </ul>
     </section>
 
-    <!-- ═══ 05 CREDENTIALS ═══ -->
-    <section id="certs" class="stage section" data-stage="05 Credentials">
+    <!-- ═══ 06 OFFERS ═══ -->
+    <section id="offers" class="stage section" data-stage="06 Offers">
       <header class="section__head">
-        <p class="label">05 / Certifications</p>
+        <p class="label">06 / Work with me</p>
         <div class="section__title-row">
-          <h2 class="display h2">Paper trail.</h2>
-          <span class="mono dim">9 records</span>
+          <h2 class="display h2">Pick a door.</h2>
+          <span class="mono dim">3 ways in</span>
         </div>
       </header>
-      <ul class="certs">
-        <li><span class="mono dim">2025</span><span class="certs__name">Google AI Essentials</span><span class="mono dim">Google / Coursera · valid to 2028</span></li>
-        <li><span class="mono dim">2022</span><span class="certs__name">JavaScript</span><span class="mono dim">W3Schools</span></li>
-        <li><span class="mono dim">2022</span><span class="certs__name">Learn JavaScript</span><span class="mono dim">Codecademy</span></li>
-        <li><span class="mono dim">2022</span><span class="certs__name">Learn Bootstrap</span><span class="mono dim">Codecademy</span></li>
-        <li><span class="mono dim">2022</span><span class="certs__name">Learn How to Code</span><span class="mono dim">Codecademy</span></li>
-        <li><span class="mono dim">2022</span><span class="certs__name">Code Foundations Skill Path</span><span class="mono dim">Codecademy</span></li>
-        <li><span class="mono dim">2022</span><span class="certs__name">Learn CSS</span><span class="mono dim">Codecademy</span></li>
-        <li><span class="mono dim">2022</span><span class="certs__name">Learn HTML</span><span class="mono dim">Codecademy</span></li>
-        <li><span class="mono dim">2022</span><span class="certs__name">Learn the Command Line</span><span class="mono dim">Codecademy</span></li>
-      </ul>
+
+      <div class="offers">
+        <article class="offer">
+          <p class="offer__n mono accent">A</p>
+          <p class="label">For local business owners</p>
+          <h3 class="display h3">Get found online.</h3>
+          <p>Being good isn't enough. You have to be findable.</p>
+          <ul class="offer__list mono">
+            <li>fast mobile website</li>
+            <li>Google Business Profile cleanup</li>
+            <li>set up so AI search can read it</li>
+            <li>one clear button: call or book</li>
+            <li>flat price, fixed timeline</li>
+          </ul>
+          <a href="mailto:biniamefrem1211@gmail.com?subject=SITE%20%E2%80%94%20free%203-point%20audit&body=Business%20name%3A%0ACity%3A%0AWebsite%20(if%20any)%3A" class="box-btn box-btn--accent mono">Get a free 3-point audit →</a>
+          <p class="mono dim small">or DM <strong>SITE</strong> to @bini_lele</p>
+        </article>
+
+        <article class="offer">
+          <p class="offer__n mono accent">B</p>
+          <p class="label">For anyone starting from zero</p>
+          <h3 class="display h3">Learn AI.</h3>
+          <p>AI won't replace you. Someone using AI will.</p>
+          <ul class="offer__list mono">
+            <li>free AZ-900 study pack</li>
+            <li>AI Prompt Vault: 124 prompts</li>
+            <li>AI Fluency: 175 pages, the 4D framework</li>
+            <li>delegation · description · discernment · diligence</li>
+          </ul>
+          <a href="https://stan.store/Bini_lele" target="_blank" rel="noopener" class="box-btn box-btn--accent mono">Open the store ↗</a>
+          <p class="mono dim small">or comment <strong>AZURE</strong> on any post</p>
+        </article>
+
+        <article class="offer">
+          <p class="offer__n mono accent">C</p>
+          <p class="label">For schools, nonprofits, brands</p>
+          <h3 class="display h3">Talks &amp; partners.</h3>
+          <p>Nobody can lay off what you know.</p>
+          <ul class="offer__list mono">
+            <li>talks: circus to code, foster care to AI</li>
+            <li>AI workshops for students and teams</li>
+            <li>AfterCare pilots and funding</li>
+            <li>brand partnerships that fit</li>
+          </ul>
+          <a href="mailto:biniamefrem1211@gmail.com?subject=Speaking%20%2F%20partnership" class="box-btn box-btn--accent mono">Send an invite →</a>
+          <p class="mono dim small">English · Amharic · Tigrinya · Spanish</p>
+        </article>
+      </div>
     </section>
 
-    <!-- ═══ 06 CONTACT ═══ -->
-    <section id="contact" class="stage section contact" data-stage="06 Contact">
-      <p class="label">06 / Contact</p>
+    <!-- ═══ 07 BELIEFS ═══ -->
+    <section id="beliefs" class="stage section" data-stage="07 Beliefs">
+      <header class="section__head">
+        <p class="label">07 / What I believe</p>
+      </header>
+      <ul class="beliefs">
+        <li><span class="mono dim">01</span><p class="display">Where you start isn't the ending.</p></li>
+        <li><span class="mono dim">02</span><p class="display">You don't need permission. You need a plan and a few hours a night.</p></li>
+        <li><span class="mono dim">03</span><p class="display">AI won't replace you. <span class="accent">Someone using AI will.</span></p></li>
+        <li><span class="mono dim">04</span><p class="display">Being good isn't enough. You have to be findable.</p></li>
+        <li><span class="mono dim">05</span><p class="display">Nobody can lay off what you know.</p></li>
+      </ul>
+
+      <div class="against">
+        <p class="label">What I'm against</p>
+        <ul class="mono">
+          <li>fake gurus with rented Lamborghinis</li>
+          <li>"learn to code in 30 days" lies</li>
+          <li>small businesses ripped off for bad websites</li>
+          <li>young people aging out with nobody to ask</li>
+        </ul>
+      </div>
+
+      <div class="credentials">
+        <p class="label">Paper trail</p>
+        <ul class="certs">
+          <li><span class="mono dim">2025</span><span class="certs__name">Google AI Essentials</span><span class="mono dim">Google / Coursera · valid to 2028</span></li>
+          <li><span class="mono dim">—</span><span class="certs__name">Junior Web Developer, full-stack</span><span class="mono dim">Generation USA</span></li>
+          <li><span class="mono dim">—</span><span class="certs__name">Computer Science coursework</span><span class="mono dim">Fullerton College</span></li>
+          <li><span class="mono dim">2022</span><span class="certs__name">JavaScript</span><span class="mono dim">W3Schools</span></li>
+          <li><span class="mono dim">2022</span><span class="certs__name">Code Foundations · HTML · CSS · JavaScript · Bootstrap · Command Line</span><span class="mono dim">Codecademy · 7 courses</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ═══ 08 CONTACT ═══ -->
+    <section id="contact" class="stage section contact" data-stage="08 Contact">
+      <p class="label">08 / Contact</p>
       <h2 class="display contact__big">Let's build<br><span class="accent">something.</span></h2>
-      <p class="contact__sub">A project, a role, or a question. My inbox is open.</p>
+      <p class="contact__sub">A site, a talk, a partnership, or just your story. Reply to every message. That's the rule.</p>
 
       <div class="contact__grid">
         <ul class="contact__links mono">
           <li><span class="dim">email</span><a href="mailto:biniamefrem1211@gmail.com">biniamefrem1211@gmail.com ↗</a></li>
-          <li><span class="dim">linkedin</span><a href="https://www.linkedin.com/in/biniam-efrem-910aab209/" target="_blank" rel="noopener">in/biniam-efrem ↗</a></li>
+          <li><span class="dim">linkedin</span><a href="https://www.linkedin.com/in/biniam-efrem-910aab209" target="_blank" rel="noopener">in/biniam-efrem ↗</a></li>
+          <li><span class="dim">tiktok</span><a href="https://www.tiktok.com/@bini_lele" target="_blank" rel="noopener">@bini_lele ↗</a></li>
+          <li><span class="dim">instagram</span><a href="https://www.instagram.com/bini_lele" target="_blank" rel="noopener">@bini_lele ↗</a></li>
+          <li><span class="dim">youtube</span><a href="https://www.youtube.com/@BiniamAI" target="_blank" rel="noopener">@BiniamAI ↗</a></li>
+          <li><span class="dim">store</span><a href="https://stan.store/Bini_lele" target="_blank" rel="noopener">stan.store/Bini_lele ↗</a></li>
           <li><span class="dim">github</span><a href="https://github.com/biniam1211" target="_blank" rel="noopener">biniam1211 ↗</a></li>
-          <li><span class="dim">resume</span><a href="./assets/Biniam efrem Resume.pdf" target="_blank" rel="noopener">pdf ↗</a></li>
         </ul>
 
-        <form action="mailto:biniamefrem1211@gmail.com" method="POST" enctype="text/plain" class="form">
+        <form class="form" id="contactForm" novalidate>
+          <fieldset class="field">
+            <legend class="mono dim">I'm reaching out about</legend>
+            <div class="pills">
+              <label><input type="radio" name="topic" value="A website for my business" checked><span>a website</span></label>
+              <label><input type="radio" name="topic" value="Learning AI"><span>learning AI</span></label>
+              <label><input type="radio" name="topic" value="AfterCare partnership"><span>AfterCare</span></label>
+              <label><input type="radio" name="topic" value="Speaking / workshop"><span>a talk</span></label>
+              <label><input type="radio" name="topic" value="A role or engineering work"><span>a role</span></label>
+            </div>
+          </fieldset>
           <label class="field"><span class="mono dim">name</span><input type="text" name="name" required autocomplete="name"></label>
-          <label class="field"><span class="mono dim">email</span><input type="email" name="email" required autocomplete="email"></label>
           <label class="field"><span class="mono dim">message</span><textarea name="message" rows="4" required></textarea></label>
           <button type="submit" class="box-btn box-btn--accent mono">POST /message →</button>
+          <p class="mono dim small" id="formNote">Opens your email app with this filled in.</p>
         </form>
       </div>
     </section>
   </main>
 
   <footer class="foot mono">
-    <a href="#intake" aria-label="Back to top">^</a>
-    <span>© <span id="year">2026</span> Biniam Efrem · Los Angeles</span>
+    <a href="#intake" aria-label="Back to top">^ top</a>
+    <span>© <span id="year">2026</span> Biniam Efrem · bini_lele · Same kid. Different decision.</span>
     <span id="footTrace">BE-00000000</span>
   </footer>
 
-  <script>
-    /* ── Theme (carbon / bone) ── */
-    const root = document.documentElement;
-    const themeLabel = document.getElementById('themeLabel');
-    const syncLabel = () => { themeLabel.textContent = root.dataset.theme === 'carbon' ? 'Light' : 'Dark'; };
-    syncLabel();
-    document.getElementById('themeToggle').addEventListener('click', () => {
-      root.dataset.theme = root.dataset.theme === 'carbon' ? 'bone' : 'carbon';
-      localStorage.setItem('theme', root.dataset.theme);
-      syncLabel();
-    });
+  <!-- ═══ SKIM (10-second version) ═══ -->
+  <dialog class="sheet" id="skim" aria-labelledby="skimTitle">
+    <div class="sheet__inner">
+      <p class="label">Skim · 10 seconds</p>
+      <h2 class="display h2" id="skimTitle">The short version.</h2>
+      <ul class="skim mono">
+        <li><span class="dim">who</span><span>Biniam Efrem · @bini_lele · Los Angeles</span></li>
+        <li><span class="dim">route</span><span>Ethiopian circus kid → Brazil at 12 → US foster care → janitor → self-taught coder → AI engineer</span></li>
+        <li><span class="dim">now</span><span>Agentic Full-Cycle Engineer, MindHYVE.ai</span></li>
+        <li><span class="dim">builds</span><span>AI agents · web &amp; mobile apps · websites for local business</span></li>
+        <li><span class="dim">mission</span><span>AfterCare: resources for foster youth, by zip code</span></li>
+        <li><span class="dim">teaches</span><span>AI for people starting from zero, in 4 languages</span></li>
+        <li><span class="dim">ask</span><span><a class="accent" href="mailto:biniamefrem1211@gmail.com">biniamefrem1211@gmail.com</a></span></li>
+      </ul>
+      <button class="box-btn mono" type="button" data-close>close · esc</button>
+    </div>
+  </dialog>
 
-    /* ── Trace line ── */
-    const now = new Date();
-    const pad = n => String(n).padStart(2, '0');
-    const trace = `BE-${now.getUTCFullYear()}${pad(now.getUTCMonth() + 1)}${pad(now.getUTCDate())}-T${pad(now.getUTCHours())}${pad(now.getUTCMinutes())}${pad(now.getUTCSeconds())}Z`;
-    document.getElementById('traceId').textContent = trace;
-    document.getElementById('footTrace').textContent = trace;
-    document.getElementById('today').textContent = now.toISOString().slice(0, 10);
-    document.getElementById('year').textContent = now.getFullYear();
-    const off = -now.getTimezoneOffset() / 60;
-    document.getElementById('tz').textContent = 'UTC' + (off >= 0 ? '+' : '') + off;
-    document.getElementById('ptr').textContent = matchMedia('(pointer:fine)').matches ? 'fine' : 'coarse';
-    const vp = () => { document.getElementById('vp').textContent = `${innerWidth}×${innerHeight}`; };
-    vp(); addEventListener('resize', vp);
+  <!-- ═══ COMMAND MENU ═══ -->
+  <dialog class="sheet sheet--cmd" id="cmd" aria-label="Command menu">
+    <div class="sheet__inner">
+      <input class="cmd__input mono" id="cmdInput" type="text" placeholder="Type to jump: story, aftercare, sites, store…" autocomplete="off" aria-label="Search commands">
+      <ul class="cmd__list mono" id="cmdList" role="listbox"></ul>
+      <p class="mono dim small">↑↓ to move · enter to go · esc to close</p>
+    </div>
+  </dialog>
 
-    /* ── Rotating role (typewriter) ── */
-    const roles = ['Agentic Full-Cycle Engineer', 'AI & Cybersecurity Engineer', 'Mobile & Web Developer', 'Vibe Coder'];
-    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const roleEl = document.getElementById('role');
-    if (!reduce) {
-      let r = 0, i = roles[0].length, deleting = true;
-      setTimeout(function tick() {
-        const word = roles[r];
-        if (deleting) {
-          i--; roleEl.textContent = word.slice(0, i);
-          if (i === 0) { deleting = false; r = (r + 1) % roles.length; }
-          setTimeout(tick, 35);
-        } else {
-          const next = roles[r];
-          i++; roleEl.textContent = next.slice(0, i);
-          if (i === next.length) { deleting = true; setTimeout(tick, 2400); }
-          else setTimeout(tick, 60);
-        }
-      }, 2600);
-    }
-
-    /* ── Stage rail: active stage, progress, time in view ── */
-    const stages = [...document.querySelectorAll('.stage')];
-    const ticks = [...document.querySelectorAll('.rail__tick')];
-    const railStage = document.getElementById('railStage');
-    const railTime = document.getElementById('railTime');
-    const railProgress = document.getElementById('railProgress');
-    let active = 0, since = performance.now();
-    function onScroll() {
-      const mid = scrollY + innerHeight * 0.4;
-      let idx = 0;
-      stages.forEach((s, k) => { if (s.offsetTop <= mid) idx = k; });
-      if (idx !== active) { active = idx; since = performance.now(); }
-      ticks.forEach((t, k) => t.classList.toggle('is-on', k <= idx));
-      railStage.textContent = stages[idx].dataset.stage;
-      const max = document.documentElement.scrollHeight - innerHeight;
-      railProgress.style.transform = `scaleY(${max > 0 ? scrollY / max : 0})`;
-    }
-    addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
-    setInterval(() => {
-      const t = (performance.now() - since) / 1000;
-      railTime.textContent = `in view ${pad(Math.floor(t / 60))}:${pad(Math.floor(t % 60))}.${Math.floor((t * 10) % 10)}`;
-    }, 100);
-
-    /* ── Reveal on scroll ── */
-    const io = new IntersectionObserver(es => es.forEach(e => {
-      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-    }), { threshold: 0.12 });
-    document.querySelectorAll('.section__head, .row, .work__item, .certs li, .about, .contact__grid').forEach(el => {
-      el.classList.add('reveal'); io.observe(el);
-    });
-  </script>
+  <script src="main.js" defer></script>
 </body>
 </html>
